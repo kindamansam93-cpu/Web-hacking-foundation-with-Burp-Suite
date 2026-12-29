@@ -1,6 +1,6 @@
 # Web-hacking-foundation-with-Burp-Suite
 
-## Steps:
+## Steps: 
 
 Understand the structure of an HTTP request/response (headers, body).
 
